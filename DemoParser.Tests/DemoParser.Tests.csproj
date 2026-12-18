@@ -81,15 +81,11 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" />
     <PackageReference Include="RavenDB.Client" />
-    <PackageReference Include="System.Formats.Asn1" />
-    <PackageReference Include="System.Net.Http" />
-    <PackageReference Include="System.Text.RegularExpressions" />
     <PackageReference Include="xunit" />
     <PackageReference Include="xunit.runner.visualstudio">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Newtonsoft.Json" VersionOverride="13.0.4" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DemoParser\DemoParser.csproj" />

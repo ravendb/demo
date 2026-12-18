@@ -1,5 +1,3 @@
-import * as Cookies from "js-cookie";
-
 class CookieNames {
     public static readonly consentGiven = "consent-given";
     public static readonly trackingDisabled = "tracking-disabled";
@@ -9,11 +7,13 @@ export class CookieJar {
     private static readonly expireDays = 365;
 
     private static _setCookieValue(cookieName: string, value: string) {
-        Cookies.set(cookieName, value, { expires: this.expireDays });
+        const expires = new Date(Date.now() + this.expireDays * 864e5).toUTCString();
+        document.cookie = `${cookieName}=${encodeURIComponent(value)}; expires=${expires}; path=/`;
     }
 
     private static _readCookieValue(cookieName: string): string {
-        return Cookies.get(cookieName);
+        const cookie = document.cookie.split("; ").find(c => c.startsWith(cookieName + "="));
+        return cookie && decodeURIComponent(cookie.substring(cookieName.length + 1));
     }
 
     private static _setCookieBoolValue(cookieName: string, value: boolean) {

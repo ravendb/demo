@@ -11,10 +11,6 @@
     <PackageReference Include="Microsoft.Extensions.Logging.Console" />
     <PackageReference Include="NLog.Extensions.Logging" />
     <PackageReference Include="RavenDB.Client" />
-    <PackageReference Include="System.Formats.Asn1" />
-    <PackageReference Include="System.Net.Http" />
-    <PackageReference Include="System.Text.RegularExpressions" />
-    <PackageReference Include="Newtonsoft.Json" VersionOverride="13.0.4" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DemoCommon\DemoCommon.csproj" />
