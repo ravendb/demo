@@ -41,18 +41,10 @@
     <EmbeddedResource Include="Data\media_subset.ravendbdump" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.SpaServices" />
     <PackageReference Include="Microsoft.AspNetCore.SpaServices.Extensions" />
-    <PackageReference Include="Microsoft.Extensions.Configuration" />
-    <PackageReference Include="Microsoft.Extensions.Logging" />
     <PackageReference Include="NLog.Web.AspNetCore" />
     <PackageReference Include="NWebsec.AspNetCore.Middleware" />
     <PackageReference Include="RavenDB.Client" />
-    <PackageReference Include="System.Formats.Asn1" />
-    <PackageReference Include="System.Net.Http" />
-    <PackageReference Include="System.Text.Encodings.Web" />
-    <PackageReference Include="System.Text.RegularExpressions" />
-    <PackageReference Include="Newtonsoft.Json" VersionOverride="13.0.4" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DemoCommon\DemoCommon.csproj" />

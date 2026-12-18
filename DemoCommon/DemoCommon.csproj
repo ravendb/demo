@@ -4,9 +4,5 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="RavenDB.Client" />
-    <PackageReference Include="System.Formats.Asn1" />
-    <PackageReference Include="System.Net.Http" />
-    <PackageReference Include="System.Text.RegularExpressions" />
-    <PackageReference Include="Newtonsoft.Json" VersionOverride="13.0.4" />
   </ItemGroup>
 </Project>
